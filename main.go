@@ -104,8 +104,8 @@ func main() {
 
 		println()
 
-		fmt.Printf("[Break Timer - %d minute(s)]\n", config.timerFlag)
-		go startTimer(pomodoro.studyDuration, breakDone)
+		fmt.Printf("[Break Timer - %d minute(s)]\n", config.breakFlag)
+		go startTimer(pomodoro.breakDuration, breakDone)
 		<-breakDone
 		sendNotification("Break Done", "Time to study!")
 	}
